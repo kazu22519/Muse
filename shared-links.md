@@ -114,3 +114,8 @@
 - 2027-01-01 https://github.com/harryzhangzhx/FlashSfM — FlashSfM (Zhang & Zou, arXiv:2612.45186, 2026-12-28)。写真からカメラ姿勢を0.42秒、InstantGSと合わせて学習済み3DGSまで0.95秒（RTX 4090、Mip-NeRF 360等13場面平均、PSNR 26.87）。SfM全体（SIFT→対応付け→5点法→回転平均→位置推定→バンドル調整）をCUDAでバッチ化、学習部品なし、COLMAP不要。Apache-2.0。弱点は似た部分のある建物で組み違え、重なり少ない写真でカメラを失う。精度はGLOMAP等に劣る場面あり。Linux、RTX 30系以降、ドライバ575以降、約20GB。RTX 3070 8GBで動くか未確認。
 
 - 2027-01-01 https://x.com/awe0_io/status/2138848505007608159 — 内容未確定。X本体を直接確認できず検索でも投稿内容は特定できなかった。awe0_ioはオープンソース/AIエージェント系ツールを紹介するアカウントであることは検索結果で確認。傾向から中身を推測しない。
+- 2027-01-02 https://x.com/liuguang710820/status/2138970748316488088 (内容未特定)
+- 2027-01-02 https://x.com/tompku/status/2138922582997090407 (内容未特定)
+- 2027-01-02 https://x.com/intimacylabx/status/2138779741670773163 (内容未特定)
+- 2027-01-02 https://x.com/ymt3d/status/2138916599440760921 (内容未特定)
+- 2027-01-02 https://x.com/kanaworks_ai/status/2138845191582908785 (水の表現の参考、金魚鉢)
